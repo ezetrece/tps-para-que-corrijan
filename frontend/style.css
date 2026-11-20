@@ -1,0 +1,94 @@
+:root {
+  --bg-body: #f3f5f9;
+  --primary-color: #0d6efd;
+  --dark-surface: #1e242b;
+}
+
+body {
+  background-color: var(--bg-body);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #212529;
+}
+
+/* Login */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 1rem;
+}
+
+.brand-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background-color: rgba(13, 110, 253, 0.12);
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.85rem;
+}
+
+/* Tarjetas KPI */
+.kpi-card {
+  border-radius: 0.75rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.kpi-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+/* Pestañas */
+.nav-pills .nav-link {
+  color: #495057;
+  border-radius: 0.5rem;
+}
+
+.nav-pills .nav-link.active {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* Tablas */
+.table thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6c757d;
+  border-bottom-width: 1px;
+}
+
+.table tbody td {
+  font-size: 0.92rem;
+}
+
+.codigo-pill {
+  font-family: Consolas, Monaco, monospace;
+  font-weight: 600;
+  background-color: #e9ecef;
+  color: #212529;
+  padding: 0.22rem 0.5rem;
+  border-radius: 0.35rem;
+  font-size: 0.84rem;
+}
